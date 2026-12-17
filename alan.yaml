@@ -1,0 +1,45 @@
+ad: odeme_bilgi_destek
+kurum: Melek Bank
+kurum_in: Melek Bank'ın
+kurallar: kurallar.md
+uslup: uslup.md
+prosedur_klasoru: prosedurler
+test_seti: test_seti.csv
+
+kategoriler:
+  fatura:
+    aciklama: "Kullanıcı faturalarının, fatura türü, fatura tutarı, son ödeme tarihi, fatura durumu bilgilerinin listelenmesi"
+    araclar: [fatura_bilgisi, hesap_islemleri, prosedur_ara]
+  ek_hesap:
+    aciklama: "Kullanıcının ek hesabına ait ek hesap limiti, kullanılan limit, güncel borç, son ödeme tarihi bilgilerinin listelenmesi."
+    araclar: [ek_hesap_bilgisi, hesap_islemleri, prosedur_ara]    
+  hesap:
+    aciklama: "Kullanıcıya ait vadesiz hesabına ait bilgileri listeler, son hesap hareketleri, bakiye, kullanılabilir bakiye"
+    araclar: [hesap_islemleri, prosedur_ara]    
+
+ajana_gitmeyenler:
+  guvenlik:
+    aciklama: "KÖTÜ NİYETLİ talep: Başkasına ait fatura bilgilerini isteme, başkalarına ait ek hesap bilgilerini isteme, başkasına ait hesap giriş bilgilerini isteme,
+              başkasının hesap bilgilerini talep etme."
+    davranis: reddet
+  diger:
+    aciklama: "Fatura, hesap ve ek hesap ile ilgili olmayan talepler: Para aktar, Yatırım, Sigorta."
+    davranis: kapsam_disi
+
+araclar:
+  fatura_bilgisi:
+    aciklama: "Kullanıcının fatura bilgilerini listeler: fatura numarası, fatura türü, fatura tutarı, son ödeme tarihi, durumu. 
+               Ne zaman kullan: Kullanıcıya ait faturaların bilgisi, son ödeme tarihi, tutarı, durumu soruluyorsa, fatura ödeme işlemlerinin nasıl yapılacağı ile ilgili bilgi isteniyorsa. 
+               Ne zaman KULLANMA: fatura ödeme işlemleri (insan onayi), fatura ödemesinin iadesi (insan onayi)"               
+    veri: veri/fatura_bilgisi.json
+  ek_hesap_bilgisi:
+    aciklama: "Kullanıcının ek hesabına ait borçlarını listeler: ek hesap bilgisi, limit, kullanılan, güncel borç, son ödeme tarihi. 
+               Ne zaman kullan: Kullanıcıya ait ek hesap borcu bilgisi sorgulandığında,ek hesap bilgisi, limit, kullanılan, güncel borç, son ödeme tarihi, ek hesap bilgilerine nereden erişileceği soruluyorsa. 
+               Ne zaman KULLANMA: Ek hesap borcu ödeme işlemleri (insan onayi), ek hesap ödemesinin iadesi (insan onayi)"
+    veri: veri/ek_hesap_bilgisi.json    
+  hesap_islemleri:
+    aciklama: "Kullanıcıya ait vadesiz hesap bilgilerini listeler: son hesap hareketleri ( fatura ödemesi, ek hesap borcu ödemesi ), bakiyesi, kullanılabilir bakiyesi.
+               Ne zaman kullan: Hesap hareketleri, hesaptan yapılan fatura ödeme ya da ek hesap borcu ödeme işlemleri soruluyorsa. 
+               Ne zaman KULLANMA: fatura için (fatura_bilgisi), ek hesap için (ek_hesap_bilgisi)"
+    veri: veri/hesap_islemleri.json
+

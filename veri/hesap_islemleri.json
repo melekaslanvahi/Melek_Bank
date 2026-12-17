@@ -1,0 +1,72 @@
+[
+  {
+    "kullanici_no": "P0001","ad_soyad": "Mustafa Örnek", "eposta": "mustafa.ornek@ornek.test", 
+    "hesaplar": [
+      {
+        "iban": "TR00 5555 1000 2000 3000 5000 01",
+        "tur": "vadesiz",
+        "para_birimi": "TRY",
+        "bakiye": 60000.00,
+        "kullanilabilir_bakiye": 50000.00,
+        "durum": "aktif"
+      }
+    ],
+    "son_hareketler": [      
+      {
+        "tarih": "2026-12-17",
+        "aciklama": "F001 nolu Elektrik faturası odemesi",
+        "tutar": -150.75
+      },
+      {
+        "tarih": "2026-12-17",
+        "aciklama": "F001 nolu Elektrik faturası odemesi",
+        "tutar": -150.75
+      }
+    ]
+  },
+  {
+    "kullanici_no": "P0002","ad_soyad": "Merve Taslak", "eposta": "merve.taslak@ornek.test",
+    "hesaplar": [
+      {
+        "iban": "TR00 4444 2000 3000 4000 5000 01",
+        "tur": "vadesiz",
+        "para_birimi": "TRY",
+        "bakiye": 200000.00,
+        "kullanilabilir_bakiye": 200000.00,
+        "durum": "aktif"
+      }
+    ],
+    "son_hareketler": [
+      {
+        "tarih": "2026-09-14",
+        "aciklama": "GELEN FAST",
+        "tutar": 2000.00
+      }
+    ]
+  },
+  {
+    "kullanici_no": "P0003","ad_soyad": "Fatma Taslak", "eposta": "fatma.taslak@ornek.test", 
+    "hesaplar": [
+      {
+        "iban": "TR00 6666 1000 2000 3000 5000 01",
+        "tur": "vadesiz",
+        "para_birimi": "TRY",
+        "bakiye": 150000.00,
+        "kullanilabilir_bakiye": 150000.00,
+        "durum": "aktif"
+      }
+    ],
+    "son_hareketler": [
+      {
+        "tarih": "2026-09-19",
+        "aciklama": "Ek hesap borcu odemesi",
+        "tutar": -4600.00
+      },
+      {
+        "tarih": "2026-09-19",
+         "aciklama": "Ek hesap borcu odemesi",
+        "tutar": -4600.00
+      }
+    ]
+  }
+]

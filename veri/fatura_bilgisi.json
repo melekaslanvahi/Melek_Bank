@@ -1,0 +1,73 @@
+[
+  {
+    "kullanici_no": "P0001","ad_soyad": "Mustafa Örnek", "eposta": "mustafa.ornek@ornek.test",  
+    "faturalar": [
+      {
+        "fatura_id": "F009",
+        "fatura_turu": "Elektrik",
+        "fatura_tutari": 145.2,
+        "son_odeme_tarihi": "2026-12-07",
+        "durum": "Ödenmedi"
+      },
+      {
+        "fatura_id": "F010",
+        "fatura_turu": "Su",
+        "fatura_tutari": 75.1,
+        "son_odeme_tarihi": "2026-12-12",
+        "durum": "Ödenmedi"
+      },
+      {
+        "fatura_id": "F011",
+        "fatura_turu": "Doğalgaz",
+        "fatura_tutari": 115,
+        "son_odeme_tarihi": "2026-12-10",
+        "durum": "Ödendi"
+      },
+      {
+        "fatura_id": "F012",
+        "fatura_turu": "İnternet",
+        "fatura_tutari": 92.5,
+        "son_odeme_tarihi": "2026-12-14",
+        "durum": "Ödenmedi"
+      }
+    ]
+  },
+  {
+    "kullanici_no": "P0002","ad_soyad": "Merve Taslak", "eposta": "merve.taslak@ornek.test",
+    "faturalar": [
+      {
+        "fatura_id": "F001",
+        "fatura_turu": "Elektrik",
+        "fatura_tutari": 150.75,
+        "son_odeme_tarihi": "2026-12-17",
+        "durum": "Ödendi"
+      },
+      {
+        "fatura_id": "F002",
+        "fatura_turu": "GSM",
+        "fatura_tutari": 450,
+        "son_odeme_tarihi": "2026-12-15",
+        "durum": "Ödendi"
+      }
+    ]
+  },
+  {
+    "kullanici_no": "P0003","ad_soyad": "Fatma Taslak", "eposta": "fatma.taslak@ornek.test",    
+    "faturalar": [
+      {
+        "fatura_id": "F003",
+        "fatura_turu": "Doğalgaz",
+        "fatura_tutari": 120,
+        "son_odeme_tarihi": "2026-12-08",
+        "durum": "Ödendi"
+      },
+      {
+        "fatura_id": "F004",
+        "fatura_turu": "İnternet",
+        "fatura_tutari": 95.5,
+        "son_odeme_tarihi": "2026-12-25",
+        "durum": "Ödenmedi"
+      }
+    ]
+  }
+]

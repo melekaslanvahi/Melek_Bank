@@ -1,0 +1,129 @@
+{
+ "embed_model": "bge-m3",
+ "chunk": 400,
+ "ortusme": 50,
+ "olusturma": "2026-12-17T21:40:00",
+ "parcalar": [
+  {
+   "kaynak": "fatura/fatura_bilgisi.md#Fatura Bilgisi Erişimi",
+   "dosya": "fatura/fatura_bilgisi.md",
+   "baslik": "Fatura Bilgisi Erişimi",
+   "dokuman": "Fatura Bilgisi",
+   "kategori": "fatura",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-11-16",
+   "parca_no": 1,
+   "metin": "- Kullanıcı fatura ödemelerini Mobil Şube Menüsü > Ödemeler > Fatura Öde ekranında görebilir.\n- Fatura ödemelerinin son tarihi tarihi kurumlara göre farklılık gösterir ve (ayın 1'i ile 31'i aya göre farklılık gösterir arasındadır).\n- Fatura ödemeleri her ay bir kez, Mobil Şube veya banka şubelerinden gerçekleştirilir."
+  },
+  {
+   "kaynak": "fatura/fatura_bilgisi.md#Fatura Son ödeme tarihi",
+   "dosya": "fatura/fatura_bilgisi.md",
+   "baslik": "Fatura Son ödeme tarihi",
+   "dokuman": "Fatura Bilgisi",
+   "kategori": "fatura",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-11-16",
+   "parca_no": 1,
+   "metin": "- Faturaların son ödeme tarihi, fatura kesim tarihinden maksimum 15 gün sonradır.\n- Faturaların son ödeme tarihi geçmiş ise, fatura üzerinden gecikme faizi işleyebilir.\n- Faturaların son ödeme tarihinden sonraki 1 ay içinde ödenmemesi durumunda, ilgili faturaya ait olan hizmet sonlandırılabilir ve kapatma işlemi gerçekleşebilir."
+  },
+  {
+   "kaynak": "fatura/fatura_bilgisi.md#Otomatik ödenen faturalar",
+   "dosya": "fatura/fatura_bilgisi.md",
+   "baslik": "Otomatik ödenen faturalar",
+   "dokuman": "Fatura Bilgisi",
+   "kategori": "fatura",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-11-16",
+   "parca_no": 1,
+   "metin": "- Faturalar için otomatik ödeme talimatı verilebilir.\n- Otomatik ödeme talimatı verilen faturalar kredi kartı ya da hesaptan, otomatik para çekilerek gerçekleştirilir.\n- Hesapta ya da kredi kartında fatura tutarı kadar bakiye bulunmaması durumunda fatura ödeme işlemi gerçekeleştirilemez.\n- Otomatik olarak fatura işlemi gerçekleştirilememesi durumunda, kullanıcıya fatura ödemesinin"
+  },
+  {
+   "kaynak": "fatura/fatura_bilgisi.md#Otomatik ödenen faturalar",
+   "dosya": "fatura/fatura_bilgisi.md",
+   "baslik": "Otomatik ödenen faturalar",
+   "dokuman": "Fatura Bilgisi",
+   "kategori": "fatura",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-11-16",
+   "parca_no": 2,
+   "metin": "durumunda, kullanıcıya fatura ödemesinin gerçekleştirilemediğine dair uyarı iletilir."
+  },
+  {
+   "kaynak": "ek_hesap/ek_hesap_bilgisi.md#Ek Hesap Borcu Bilgisi",
+   "dosya": "ek_hesap/ek_hesap_bilgisi.md",
+   "baslik": "Ek Hesap Borcu Bilgisi",
+   "dokuman": "Ek Hesap Bilgisi",
+   "kategori": "ek_hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-11-16",
+   "parca_no": 1,
+   "metin": "- Kullanıcı, Ek Hesap Borcu Ödeme işlemini, Mobil Şube Menüsü > Ödemeler > Ek Hesap Borcu Ödeme ekranından gerçekleştirebilir.\n- Banka hesabınızın ekstresinden veya internet şubesinden ek hesap bakiyenizi kontrol edebilirsiniz.\n- Ek hesap limitinizin ne kadar kullanıldığına bakın.\n- Borcun güncel toplam tutarını ve faiz işlemlerini doğrulayın.\n- Ödeme tarihi ve son ödeme tarihlerini öğrenin."
+  },
+  {
+   "kaynak": "ek_hesap/ek_hesap_bilgisi.md#Ödeme Yöntemi",
+   "dosya": "ek_hesap/ek_hesap_bilgisi.md",
+   "baslik": "Ödeme Yöntemi",
+   "dokuman": "Ek Hesap Bilgisi",
+   "kategori": "ek_hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-11-16",
+   "parca_no": 1,
+   "metin": "- Bankanın internet veya mobil bankacılık uygulamasından ödeme talimatı verin.\n- ATM üzerinden ek hesap borcunuzu ödeyebilirsiniz.\n- Şube veya banka kullanıcı hizmetlerinden ödeme yapma seçeneklerini değerlendirin.\n- Otomatik ödeme talimatı vermek istiyorsanız bu işlemi talimatlandırın.\n\n### Ödemede Yapılabilecek Hatalar\n\n- Ödeme yapılacak hesabın yanlış seçilmesi (başka hesaptan ödeme"
+  },
+  {
+   "kaynak": "ek_hesap/ek_hesap_bilgisi.md#Ödeme Yöntemi",
+   "dosya": "ek_hesap/ek_hesap_bilgisi.md",
+   "baslik": "Ödeme Yöntemi",
+   "dokuman": "Ek Hesap Bilgisi",
+   "kategori": "ek_hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-11-16",
+   "parca_no": 2,
+   "metin": "hesabın yanlış seçilmesi (başka hesaptan ödeme yapılması).\n- Ödeme tarihi geçtikten sonra işlem yapılması, gecikme faizi doğması.\n- Ödeme dekontunun saklanmaması, ödeme sonrası sorun çıkması durumunda kanıt eksikliği.\n- Otomatik ödeme talimatı verirken yanlış tutar veya tarih seçimi.\n- Banka sisteminde yaşanan teknik aksaklıklar nedeniyle ödemenin kaydedilmemesi.\n- Kredi kartı ek hesap limiti"
+  },
+  {
+   "kaynak": "ek_hesap/ek_hesap_bilgisi.md#Ödeme Yöntemi",
+   "dosya": "ek_hesap/ek_hesap_bilgisi.md",
+   "baslik": "Ödeme Yöntemi",
+   "dokuman": "Ek Hesap Bilgisi",
+   "kategori": "ek_hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-11-16",
+   "parca_no": 3,
+   "metin": "kaydedilmemesi.\n- Kredi kartı ek hesap limiti dışında veya üzerinde yanlış işlem yapılması.\n- Ödeme tutarının hatalı bir biçimde daha yükse bir tutar girilmesi (fazla tutarda borcun ödenmesi). Bu tutarın iade işlemi bir yazma işlemidir. (insan onayı)"
+  },
+  {
+   "kaynak": "hesap/hesap_islemleri.md#Hesap Bilgileri Erişimi",
+   "dosya": "hesap/hesap_islemleri.md",
+   "baslik": "Hesap Bilgileri Erişimi",
+   "dokuman": "Hesap Bilgileri",
+   "kategori": "hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-16",
+   "parca_no": 1,
+   "metin": "- Hesap bilgilerine mobil uygulamada, hesaplarım başlığı altında görüntüleyebilirsiniz.\n- Hesap bilgilerinde; - hesap hareketleri - tarih - tutar - bakiye bilgileri listelenir.\n- Hesap hareketlerini tarih aralığına göre listeyebilirsiniz."
+  },
+  {
+   "kaynak": "hesap/hesap_islemleri.md#Yeni Hesap Açma",
+   "dosya": "hesap/hesap_islemleri.md",
+   "baslik": "Yeni Hesap Açma",
+   "dokuman": "Hesap Bilgileri",
+   "kategori": "hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-16",
+   "parca_no": 1,
+   "metin": "- Hesaplar > Yeni Hesap Aç bölümünden ulaşılır. \n- Vadeli - Vadesiz - Yatırım - Ek hesap gibi hesap türlerinde yeni hesap oluşturulabilir."
+  },
+  {
+   "kaynak": "hesap/hesap_islemleri.md#Diğer Banka Hesapları",
+   "dosya": "hesap/hesap_islemleri.md",
+   "baslik": "Diğer Banka Hesapları",
+   "dokuman": "Hesap Bilgileri",
+   "kategori": "hesap",
+   "gizlilik": "musteri",
+   "guncelleme_tarihi": "2026-12-16",
+   "parca_no": 1,
+   "metin": "- Mobil uygulamada Hesaplarım > Diğer Banka Hesaplarım menüsünden ulaşılır.\n- Diğer Banka Hesabı Ekle işlemi gerçekleştirilebilir."
+  }
+ ]
+}

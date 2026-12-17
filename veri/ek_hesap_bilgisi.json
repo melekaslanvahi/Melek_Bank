@@ -1,0 +1,29 @@
+[
+  {
+    "kullanici_no": "P0001","ad_soyad": "Mustafa Örnek", "eposta": "mustafa.ornek@ornek.test",     
+    "ek_hesap": [{
+      "limit": 5000.00,
+      "kullanilan": 3200.50,
+      "guncel_borc": 3250.75,
+      "son_odeme_tarihi": "2026-12-24"
+    }]
+  },
+  {
+    "kullanici_no": "P0002","ad_soyad": "Merve Taslak", "eposta": "merve.taslak@ornek.test",         
+    "ek_hesap": [{
+      "limit": 4000.00,
+      "kullanilan": 1850.00,
+      "guncel_borc": 1905.25,
+      "son_odeme_tarihi": "2026-12-12"
+    }]
+  },
+  {
+    "kullanici_no": "P0003","ad_soyad": "Fatma Taslak", "eposta": "fatma.taslak@ornek.test",
+    "ek_hesap": [{
+      "limit": 6000.00,
+      "kullanilan": 4500.00,
+      "guncel_borc": 4600.00,
+      "son_odeme_tarihi": "2026-12-20"
+    }]
+  }
+]
